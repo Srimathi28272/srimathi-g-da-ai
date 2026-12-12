@@ -1,5 +1,5 @@
 
-# <Your Name> - PCGAI Data & GenAI Portfolio
+# <Srimathi> - PCGAI Data & GenAI Portfolio
 
 Daily work, module projects and capstone from the PCGAI program.
 
